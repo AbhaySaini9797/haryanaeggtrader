@@ -775,70 +775,13 @@
       <div><strong>&copy; <span id="year">2026</span> Haryana Egg Trader</strong> &middot; Nangloi, West Delhi</div>
       <div>
         Proprietorship &middot; Wholesale Egg Distribution
-        <button type="button" class="admin-trigger" onclick="openAdmin()">Admin</button>
+        
       </div>
     </footer>
   </div>
 
-  <!-- Admin Modal -->
-  <div class="modal-backdrop" id="adminModal" aria-hidden="true">
-    <div class="modal" role="dialog" aria-labelledby="adminTitle">
-      <div class="modal-header">
-        <div class="modal-title" id="adminTitle">Site Admin Panel</div>
-        <button type="button" class="close-btn" onclick="closeAdmin()" aria-label="Close">&times;</button>
-      </div>
-
-      <!-- PIN Gate -->
-      <div id="adminLogin">
-        <div class="field">
-          <label for="adminPinInput">Enter Admin PIN</label>
-          <input type="password" id="adminPinInput" placeholder="Enter PIN" onkeydown="if(event.key==='Enter') unlockAdmin()">
-        </div>
-        <button type="button" class="btn btn-primary btn-sm" onclick="unlockAdmin()">Unlock Panel</button>
-      </div>
-
-      <!-- Controls -->
-      <div id="adminControls" style="display:none;">
-        <div class="field">
-          <label for="noticeInput">Special Message / Top Banner</label>
-          <textarea id="noticeInput" placeholder="e.g., Closed tomorrow morning for Diwali — regular supply resumes next day."></textarea>
-          <div style="margin-top:6px; font-size:0.82rem;">
-            <label style="display:inline-flex; align-items:center; gap:6px; font-weight:500; cursor:pointer;">
-              <input type="checkbox" id="noticeToggle"> Show banner on site
-            </label>
-          </div>
-        </div>
-
-        <div class="field">
-          <label for="scheduleInput">Tuesday / Holiday Note</label>
-          <input type="text" id="scheduleInput" placeholder="Tuesday: Partially Off">
-        </div>
-
-        <div class="field">
-          <label>Products &amp; Formats</label>
-          <div class="inline-row">
-            <input type="text" id="newProductInput" placeholder="Add product (e.g., Organic Eggs)" onkeydown="if(event.key==='Enter') addProduct()">
-            <button type="button" class="btn btn-primary btn-sm" onclick="addProduct()">Add</button>
-          </div>
-          <div class="product-admin-list" id="productAdminList"></div>
-        </div>
-
-        <div class="inline-actions" style="justify-content: space-between; margin-top: 20px;">
-          <button type="button" class="btn btn-primary btn-sm" onclick="saveAdminChanges()">Save Changes</button>
-          <button type="button" class="btn btn-secondary btn-sm" onclick="copyDefaultsSnippet()">Copy Config for GitHub</button>
-          <button type="button" class="btn btn-secondary btn-sm" onclick="resetToDefaults()">Reset</button>
-        </div>
-
-        <div class="admin-hint">
-          <strong>Note:</strong> Because this site runs on static GitHub Pages, changes made here save in <em>this browser</em> immediately. To publish updates for all visitors, click <strong>Copy Config for GitHub</strong> and replace the <code>DEFAULT_CONFIG</code> block in your <code>index.html</code>. Change <code>ADMIN_PIN</code> in the code before going live.
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    // Change this PIN before deploying publicly
-    const ADMIN_PIN_HASH = 'PASTE_YOUR_64_CHAR_HASH_HERE';
+   <script>
+  
     const STORAGE_KEY = 'het_site_config_v1';
 
     // Master default config (edit here or paste from Admin -> Copy Config for GitHub)
