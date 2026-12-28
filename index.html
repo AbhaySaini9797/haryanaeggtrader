@@ -838,7 +838,7 @@
 
   <script>
     // Change this PIN before deploying publicly
-    const ADMIN_PIN = '664299';
+    const ADMIN_PIN_HASH = 'PASTE_YOUR_64_CHAR_HASH_HERE';
     const STORAGE_KEY = 'het_site_config_v1';
 
     // Master default config (edit here or paste from Admin -> Copy Config for GitHub)
@@ -921,7 +921,7 @@
       document.getElementById('adminModal').setAttribute('aria-hidden', 'true');
     }
 
-    function unlockAdmin() {
+    async function hashText(text) {   const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));   return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join(''); }  async function unlockAdmin() {   const pin = document.getElementById('adminPinInput').value.trim();   const enteredHash = await hashText(pin);   if (enteredHash !== ADMIN_PIN_HASH) {     alert('Incorrect PIN.');     return;   }   document.getElementById('adminLogin').style.display = 'none';   document.getElementById('adminControls').style.display = 'block';   document.getElementById('noticeInput').value = siteConfig.noticeText || '';   document.getElementById('noticeToggle').checked = Boolean(siteConfig.showNotice);   document.getElementById('scheduleInput').value = siteConfig.scheduleNote || 'Tuesday: Partially Off';   renderAdminProducts(); } {
       const pin = document.getElementById('adminPinInput').value.trim();
       if (pin !== ADMIN_PIN) {
         alert('Incorrect PIN.');
