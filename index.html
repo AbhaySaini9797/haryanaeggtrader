@@ -1,168 +1,1019 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B3B82">
+  <title>Haryana Egg Trader | Wholesale Egg Distributor — Nangloi, Delhi</title>
+  <meta name="description" content="Haryana Egg Trader is a wholesale egg distributor in Nangloi, West Delhi serving B2B buyers across Delhi, NCR, and Haryana with fresh eggs in trays, crates, and commercial loads.">
+
+  <!-- Open Graph / Link Preview -->
+  <meta property="og:title" content="Haryana Egg Trader | Wholesale Egg Distributor">
+  <meta property="og:description" content="Fresh bulk egg supply across Delhi, NCR, and Haryana. Loading & delivery: 3:00 AM – 8:00 AM. Working hours: 10:00 AM – 8:00 PM. Tuesday partially off.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://haryanaeggtrader.in">
+  <meta property="og:image" content="https://haryanaeggtrader.in/HET%20logo%20final.jpg">
+  <link rel="canonical" href="https://haryanaeggtrader.in">
+
+  <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZX6WZQNB4S"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-ZX6WZQNB4S');
   </script>
 
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Haryana Egg Trader — Wholesale Supply</title>
+  <!-- Clean Sans Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Local Business Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WholesaleStore",
+    "name": "Haryana Egg Trader",
+    "url": "https://haryanaeggtrader.in",
+    "logo": "https://haryanaeggtrader.in/HET%20logo%20final.jpg",
+    "telephone": "+91-98130-22564",
+    "description": "Wholesale egg distributor based in Nangloi, West Delhi, serving commercial buyers across Delhi, NCR, and Haryana. Tuesday partially off; occasional closures on select religious holidays.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "C-151, Saini Mohalla, Laxmi Park, Block B, Vandana Vihar, Nangloi",
+      "addressLocality": "New Delhi",
+      "addressRegion": "DL",
+      "postalCode": "110041",
+      "addressCountry": "IN"
+    },
+    "areaServed": ["Delhi", "NCR", "Haryana"],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "03:00",
+        "closes": "08:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "10:00",
+        "closes": "20:00"
+      }
+    ],
+    "hasMap": "https://share.google/oAgO7tyzkMgikB89m"
+  }
+  </script>
+
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #0B3B82;
+      --navy-dark: #082B61;
+      --navy-soft: #EEF3FA;
+      --gold: #EAB308;
+      --gold-soft: #FEF9C3;
+      --bg: #FAF9F6;
+      --surface: #FFFFFF;
+      --surface-alt: #F4F2EC;
+      --text: #111827;
+      --muted: #4B5563;
+      --subtle: #6B7280;
+      --border: #E5E2D9;
+      --danger: #B91C1C;
+      --radius: 12px;
+      --radius-sm: 8px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
     body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
       min-height: 100vh;
+    }
+
+    .top-rule {
+      height: 4px;
+      background: linear-gradient(90deg, var(--navy) 0%, var(--navy) 78%, var(--gold) 78%, var(--gold) 100%);
+    }
+
+    /* Special Notice Banner */
+    .notice-banner {
+      background: var(--gold-soft);
+      border-bottom: 1px solid #FDE047;
+      color: #713F12;
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-align: center;
+      padding: 10px 16px;
+      display: none;
+    }
+
+    .notice-banner.active {
+      display: block;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 36px 20px 48px;
+    }
+
+    /* Header */
+    .site-header {
       display: flex;
       align-items: center;
-      justify-content: center;
-      background-color: #f4f2ec;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      padding: 24px 16px;
-      color: #1f2937;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
     }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      width: 58px;
+      height: 58px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      object-fit: contain;
+      padding: 3px;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 0.8125rem;
+      color: var(--subtle);
+      margin-top: 2px;
+    }
+
+    .region-badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--navy);
+      background: var(--navy-soft);
+      border: 1px solid #D3E0F2;
+      padding: 6px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Shared Card */
     .card {
-      background: #ffffff;
-      max-width: 440px;
-      width: 100%;
-      padding: 32px 24px;
-      border-radius: 18px;
-      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.07);
-      text-align: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
     }
-    .logo {
-      max-width: 220px;
-      height: auto;
-      margin-bottom: 14px;
-    }
-    h1 {
-      color: #0B3B82;
-      font-size: 22px;
+
+    .eyebrow {
+      font-size: 0.7rem;
       font-weight: 700;
-      margin-bottom: 4px;
-    }
-    .tagline {
-      color: #4b5563;
-      font-size: 14px;
-      margin-bottom: 22px;
-    }
-    .section-title {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: #6b7280;
+      letter-spacing: 0.09em;
+      color: var(--navy);
       margin-bottom: 10px;
     }
-    .call-buttons {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-bottom: 22px;
+
+    /* Hero Card */
+    .hero {
+      margin-bottom: 16px;
     }
-    .btn-call {
+
+    .hero-title {
+      font-size: clamp(1.55rem, 3.2vw, 2.05rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.18;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    .hero-lead {
+      font-size: 0.9625rem;
+      color: var(--muted);
+      max-width: 60ch;
+      margin-bottom: 20px;
+    }
+
+    .supply-strip {
       display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .pill {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--text);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 5px 12px;
+      border-radius: 6px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      background: #0B3B82;
-      color: #ffffff;
-      text-decoration: none;
-      padding: 12px 16px;
-      border-radius: 10px;
-      font-size: 14px;
+      padding: 12px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
       font-weight: 600;
-      transition: background 0.15s ease;
-    }
-    .btn-call:hover {
-      background: #092f68;
-    }
-    .address-card {
-      display: block;
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-radius: 12px;
-      padding: 14px 16px;
       text-decoration: none;
-      color: inherit;
-      transition: border-color 0.15s ease, background 0.15s ease;
-      margin-bottom: 20px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+      font-family: inherit;
+      font-variant-numeric: tabular-nums;
+      min-height: 46px;
     }
-    .address-card:hover {
-      border-color: #0B3B82;
-      background: #f1f5f9;
+
+    .btn svg {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
     }
-    .address-title {
-      color: #0B3B82;
-      font-size: 13px;
+
+    .btn-primary {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--navy-dark);
+    }
+
+    .btn-whatsapp {
+      background: #15803D;
+      color: #FFFFFF;
+    }
+
+    .btn-whatsapp:hover {
+      background: #166534;
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--navy);
+      border-color: #CBD5E1;
+    }
+
+    .btn-secondary:hover {
+      background: var(--navy-soft);
+      border-color: var(--navy);
+    }
+
+    .btn-danger {
+      background: #FEE2E2;
+      color: var(--danger);
+      border-color: #FECACA;
+      padding: 4px 10px;
+      min-height: auto;
+      font-size: 0.78rem;
+    }
+
+    .btn-danger:hover {
+      background: #FECACA;
+    }
+
+    /* Two-column Section Grid */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .about-text {
+      font-size: 0.9375rem;
+      color: var(--muted);
+      line-height: 1.68;
+    }
+
+    /* Schedule Blocks */
+    .hours-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 4px;
+    }
+
+    .hour-block {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--navy);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+    }
+
+    .hour-block.delivery {
+      border-left-color: var(--gold);
+    }
+
+    .hour-block.exception {
+      border-left-color: #6B7280;
+      background: var(--surface-alt);
+    }
+
+    .hour-label {
+      font-size: 0.72rem;
       font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--subtle);
       margin-bottom: 4px;
     }
-    .address-text {
-      color: #374151;
-      font-size: 13px;
-      line-height: 1.4;
+
+    .hour-time {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.01em;
     }
-    .tap-hint {
+
+    .hour-note {
+      font-size: 0.8125rem;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+
+    /* Location & QR Card */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr 220px;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .info-item-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--subtle);
+      margin-bottom: 4px;
+    }
+
+    .info-item-value {
+      font-size: 0.95rem;
+      color: var(--text);
+      font-weight: 500;
+      line-height: 1.5;
+    }
+
+    .info-item-value a {
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .info-item-value a:hover {
+      text-decoration: underline;
+    }
+
+    .inline-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .btn-sm {
+      padding: 9px 14px;
+      font-size: 0.825rem;
+      min-height: 38px;
+    }
+
+    .qr-panel {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+    }
+
+    .qr-panel img {
+      width: 156px;
+      height: 156px;
+      object-fit: contain;
       display: block;
-      margin-top: 6px;
-      font-size: 11px;
-      color: #2563eb;
+    }
+
+    .qr-caption {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    /* Footer */
+    .site-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--subtle);
+    }
+
+    .site-footer strong {
+      color: var(--text);
       font-weight: 600;
     }
-    .qr-section {
-      border-top: 1px dashed #e5e7eb;
-      padding-top: 18px;
+
+    .admin-trigger {
+      background: none;
+      border: none;
+      color: var(--subtle);
+      font-size: 0.78rem;
+      font-family: inherit;
+      cursor: pointer;
+      text-decoration: underline;
+      margin-left: 8px;
     }
-    .qr-img {
-      width: 140px;
-      height: 140px;
-      object-fit: contain;
-      margin: 0 auto 6px;
+
+    .admin-trigger:hover {
+      color: var(--navy);
+    }
+
+    /* Admin Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 24, 39, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 1000;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      width: 100%;
+      max-width: 520px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .close-btn {
+      background: none;
+      border: none;
+      font-size: 1.4rem;
+      line-height: 1;
+      cursor: pointer;
+      color: var(--subtle);
+    }
+
+    .field {
+      margin-bottom: 16px;
+    }
+
+    .field label {
       display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 6px;
     }
-    .qr-caption {
-      font-size: 12px;
-      color: #6b7280;
+
+    .field input[type="text"],
+    .field input[type="password"],
+    .field textarea {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1px solid #CBD5E1;
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 0.9rem;
+    }
+
+    .field textarea {
+      resize: vertical;
+      min-height: 64px;
+    }
+
+    .inline-row {
+      display: flex;
+      gap: 8px;
+    }
+
+    .product-admin-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .product-admin-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 0.875rem;
+    }
+
+    .admin-hint {
+      font-size: 0.75rem;
+      color: var(--subtle);
+      margin-top: 12px;
+      line-height: 1.45;
+      background: var(--surface-alt);
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+    }
+
+    @media (max-width: 720px) {
+      .container {
+        padding: 20px 14px 36px;
+      }
+
+      .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding-bottom: 18px;
+        margin-bottom: 20px;
+      }
+
+      .card {
+        padding: 20px;
+      }
+
+      .actions {
+        flex-direction: column;
+      }
+
+      .actions .btn {
+        width: 100%;
+      }
+
+      .grid-2,
+      .location-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .qr-panel {
+        max-width: 240px;
+        width: 100%;
+        margin: 0 auto;
+      }
+
+      .site-footer {
+        flex-direction: column;
+        align-items: flex-start;
+      }
     }
   </style>
 </head>
 <body>
+  <div class="top-rule" aria-hidden="true"></div>
 
-  <div class="card">
-    <img src="HET logo final.jpg" alt="Haryana Egg Trader" class="logo">
-    <h1>Haryana Egg Trader</h1>
-    <p class="tagline">Wholesale Egg Distribution • Delhi &amp; NCR</p>
+  <!-- Special Announcement Banner (controlled via Admin Panel) -->
+  <div class="notice-banner" id="noticeBanner" role="status"></div>
 
-    <div class="section-title">Call For Daily Rates</div>
-    <div class="call-buttons">
-      <a class="btn-call" href="tel:+919813022564">
-        📞 Shamsher Singh: +91 9813022564
-      </a>
-      <a class="btn-call" href="tel:+917065797966">
-        📞 Deepak Kumar: +91 7065797966
-      </a>
-    </div>
+  <div class="container">
+    <!-- Header -->
+    <header class="site-header">
+      <div class="brand">
+        <img src="HET%20logo%20final.jpg" alt="Haryana Egg Trader logo" class="brand-logo" width="58" height="58">
+        <div>
+          <div class="brand-name">Haryana Egg Trader</div>
+          <div class="brand-sub">Wholesale Egg Distributor &middot; Nangloi, West Delhi</div>
+        </div>
+      </div>
+      <div class="region-badge">Delhi &middot; NCR &middot; Haryana</div>
+    </header>
 
-    <div class="section-title">Warehouse Location</div>
-    <a class="address-card" href="https://share.google/oAgO7tyzkMgikB89m" target="_blank" rel="noopener noreferrer">
-      <div class="address-title">📍 Open in Google Maps</div>
-      <div class="address-text">C151, Saini Mohalla, Laxmi Park, Block B, Vandana Vihar, Nangloi, Delhi, 110041</div>
-      <span class="tap-hint">Tap to get directions &rarr;</span>
-    </a>
+    <main>
+      <!-- Hero / Direct Contact -->
+      <section class="card hero" aria-label="Overview and Contact">
+        <div class="eyebrow">B2B Bulk Supply</div>
+        <h1 class="hero-title">Fresh eggs supplied daily for commercial buyers.</h1>
+        <p class="hero-lead">Reliable bulk fulfillment from our Nangloi depot for retail stores, bakeries, restaurants, hotels, caterers, and regional distributors.</p>
 
-    <div class="qr-section">
-      <a href="https://share.google/oAgO7tyzkMgikB89m" target="_blank" rel="noopener noreferrer">
-        <img src="better location qr code without bg.png" alt="Scan for Google Maps Location" class="qr-img">
-      </a>
-      <p class="qr-caption">Scan or tap QR code to locate store</p>
+        <div class="supply-strip" id="productList" aria-label="Product formats"></div>
+
+        <div class="actions">
+          <a href="tel:+919813022564" class="btn btn-primary" onclick="trackLead('call_click', 'hero_call')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Call Shamsher Singh &middot; +91 98130 22564
+          </a>
+
+          <a href="https://wa.me/919813022564?text=Hello%20Haryana%20Egg%20Trader%2C%20I%20would%20like%20to%20inquire%20about%20today%27s%20wholesale%20egg%20rates%20and%20bulk%20supply." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" onclick="trackLead('whatsapp_click', 'hero_whatsapp')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            WhatsApp Inquiry
+          </a>
+
+          <a href="https://share.google/oAgO7tyzkMgikB89m" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" onclick="trackLead('maps_click', 'hero_maps')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            Open Maps
+          </a>
+        </div>
+      </section>
+
+      <!-- About & Hours -->
+      <section class="grid-2" aria-label="About and Timings">
+        <div class="card">
+          <div class="eyebrow">About Us</div>
+          <p class="about-text">
+            Haryana Egg Trader is a wholesale egg distributor based in Nangloi, West Delhi, serving commercial buyers across Delhi, NCR, and Haryana. Operating from our warehouse in Laxmi Park, Vandana Vihar, we supply fresh eggs in bulk&mdash;including trays, crates, and commercial loads&mdash;to retail stores, bakeries, restaurants, hotels, caterers, and regional distributors. Early-morning loading and delivery run from 3:00 AM to 8:00 AM, and regular working hours are 10:00 AM to 8:00 PM for order bookings, inquiries, and depot visits. Except for select religious holidays, only Tuesday is partially off. We focus on consistent daily stock, careful handling, and reliable fulfillment for B2B buyers.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="eyebrow">Daily Timings</div>
+          <div class="hours-stack">
+            <div class="hour-block delivery">
+              <div class="hour-label">Loading &amp; Delivery</div>
+              <div class="hour-time">3:00 AM &ndash; 8:00 AM</div>
+              <div class="hour-note">Early-morning bulk dispatch &amp; route loading</div>
+            </div>
+            <div class="hour-block">
+              <div class="hour-label">Working Hours</div>
+              <div class="hour-time">10:00 AM &ndash; 8:00 PM</div>
+              <div class="hour-note">Order bookings, rate inquiries &amp; depot visits</div>
+            </div>
+            <div class="hour-block exception">
+              <div class="hour-label">Weekly &amp; Holiday Note</div>
+              <div class="hour-time" id="scheduleNoteText">Tuesday: Partially Off</div>
+              <div class="hour-note">Open daily except select religious holidays</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Location & QR -->
+      <section class="card" aria-label="Warehouse Location and Direct Contact">
+        <div class="eyebrow">Warehouse &amp; Contact</div>
+        <div class="location-grid">
+          <div class="info-list">
+            <div>
+              <div class="info-item-label">Depot Address</div>
+              <div class="info-item-value" id="depotAddress">
+                C-151, Saini Mohalla, Laxmi Park, Block B,<br>
+                Vandana Vihar, Nangloi, Delhi &ndash; 110041
+              </div>
+            </div>
+
+            <div>
+              <div class="info-item-label">Direct Contact</div>
+              <div class="info-item-value">
+                Shamsher Singh &mdash; <a href="tel:+919813022564" onclick="trackLead('call_click', 'location_call')">+91 98130 22564</a>
+              </div>
+            </div>
+
+            <div>
+              <div class="info-item-label">Service Coverage</div>
+              <div class="info-item-value">Delhi, NCR &amp; Haryana</div>
+            </div>
+
+            <div class="inline-actions">
+              <a href="https://share.google/oAgO7tyzkMgikB89m" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" onclick="trackLead('maps_click', 'location_maps')">
+                Get Directions
+              </a>
+              <button type="button" class="btn btn-secondary btn-sm" id="copyBtn" onclick="copyAddress()">
+                Copy Address
+              </button>
+            </div>
+          </div>
+
+          <div class="qr-panel">
+            <img src="better%20location%20qr%20code%20without%20bg.png" alt="QR code for Haryana Egg Trader depot location on Google Maps" width="156" height="156">
+            <div class="qr-caption">Scan for Depot Location</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div><strong>&copy; <span id="year">2026</span> Haryana Egg Trader</strong> &middot; Nangloi, West Delhi</div>
+      <div>
+        Proprietorship &middot; Wholesale Egg Distribution
+        <button type="button" class="admin-trigger" onclick="openAdmin()">Admin</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Admin Modal -->
+  <div class="modal-backdrop" id="adminModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-labelledby="adminTitle">
+      <div class="modal-header">
+        <div class="modal-title" id="adminTitle">Site Admin Panel</div>
+        <button type="button" class="close-btn" onclick="closeAdmin()" aria-label="Close">&times;</button>
+      </div>
+
+      <!-- PIN Gate -->
+      <div id="adminLogin">
+        <div class="field">
+          <label for="adminPinInput">Enter Admin PIN</label>
+          <input type="password" id="adminPinInput" placeholder="Enter PIN (default: 2026)" onkeydown="if(event.key==='Enter') unlockAdmin()">
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" onclick="unlockAdmin()">Unlock Panel</button>
+      </div>
+
+      <!-- Controls -->
+      <div id="adminControls" style="display:none;">
+        <div class="field">
+          <label for="noticeInput">Special Message / Top Banner</label>
+          <textarea id="noticeInput" placeholder="e.g., Closed tomorrow morning for Diwali — regular supply resumes next day."></textarea>
+          <div style="margin-top:6px; font-size:0.82rem;">
+            <label style="display:inline-flex; align-items:center; gap:6px; font-weight:500; cursor:pointer;">
+              <input type="checkbox" id="noticeToggle"> Show banner on site
+            </label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="scheduleInput">Tuesday / Holiday Note</label>
+          <input type="text" id="scheduleInput" placeholder="Tuesday: Partially Off">
+        </div>
+
+        <div class="field">
+          <label>Products &amp; Formats</label>
+          <div class="inline-row">
+            <input type="text" id="newProductInput" placeholder="Add product (e.g., Organic Eggs)" onkeydown="if(event.key==='Enter') addProduct()">
+            <button type="button" class="btn btn-primary btn-sm" onclick="addProduct()">Add</button>
+          </div>
+          <div class="product-admin-list" id="productAdminList"></div>
+        </div>
+
+        <div class="inline-actions" style="justify-content: space-between; margin-top: 20px;">
+          <button type="button" class="btn btn-primary btn-sm" onclick="saveAdminChanges()">Save Changes</button>
+          <button type="button" class="btn btn-secondary btn-sm" onclick="copyDefaultsSnippet()">Copy Config for GitHub</button>
+          <button type="button" class="btn btn-secondary btn-sm" onclick="resetToDefaults()">Reset</button>
+        </div>
+
+        <div class="admin-hint">
+          <strong>Note:</strong> Because this site runs on static GitHub Pages, changes made here save in <em>this browser</em> immediately. To publish updates for all visitors, click <strong>Copy Config for GitHub</strong> and replace the <code>DEFAULT_CONFIG</code> block in your <code>index.html</code>. Change <code>ADMIN_PIN</code> in the code before going live.
+        </div>
+      </div>
     </div>
   </div>
 
+  <script>
+    // Change this PIN before deploying publicly
+    const ADMIN_PIN = '2026';
+    const STORAGE_KEY = 'het_site_config_v1';
+
+    // Master default config (edit here or paste from Admin -> Copy Config for GitHub)
+    const DEFAULT_CONFIG = {
+      products: ['White Eggs', 'Brown Eggs', 'Trays & Crates', 'Commercial Loads'],
+      noticeText: '',
+      showNotice: false,
+      scheduleNote: 'Tuesday: Partially Off'
+    };
+
+    function loadConfig() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          return { ...DEFAULT_CONFIG, ...JSON.parse(saved) };
+        }
+      } catch (e) {}
+      return { ...DEFAULT_CONFIG, products: [...DEFAULT_CONFIG.products] };
+    }
+
+    let siteConfig = loadConfig();
+
+    function renderSite() {
+      // Products strip
+      const strip = document.getElementById('productList');
+      strip.innerHTML = '';
+      siteConfig.products.forEach((item) => {
+        const span = document.createElement('span');
+        span.className = 'pill';
+        span.textContent = item;
+        strip.appendChild(span);
+      });
+
+      // Special banner
+      const banner = document.getElementById('noticeBanner');
+      if (siteConfig.showNotice && siteConfig.noticeText.trim()) {
+        banner.textContent = siteConfig.noticeText.trim();
+        banner.classList.add('active');
+      } else {
+        banner.textContent = '';
+        banner.classList.remove('active');
+      }
+
+      // Schedule note
+      document.getElementById('scheduleNoteText').textContent = siteConfig.scheduleNote || 'Tuesday: Partially Off';
+    }
+
+    function renderAdminProducts() {
+      const list = document.getElementById('productAdminList');
+      list.innerHTML = '';
+      siteConfig.products.forEach((item, idx) => {
+        const row = document.createElement('div');
+        row.className = 'product-admin-item';
+        const label = document.createElement('span');
+        label.textContent = item;
+        const del = document.createElement('button');
+        del.type = 'button';
+        del.className = 'btn btn-danger';
+        del.textContent = 'Remove';
+        del.onclick = () => {
+          siteConfig.products.splice(idx, 1);
+          renderAdminProducts();
+        };
+        row.appendChild(label);
+        row.appendChild(del);
+        list.appendChild(row);
+      });
+    }
+
+    function openAdmin() {
+      document.getElementById('adminModal').classList.add('open');
+      document.getElementById('adminModal').setAttribute('aria-hidden', 'false');
+      document.getElementById('adminLogin').style.display = 'block';
+      document.getElementById('adminControls').style.display = 'none';
+      document.getElementById('adminPinInput').value = '';
+    }
+
+    function closeAdmin() {
+      document.getElementById('adminModal').classList.remove('open');
+      document.getElementById('adminModal').setAttribute('aria-hidden', 'true');
+    }
+
+    function unlockAdmin() {
+      const pin = document.getElementById('adminPinInput').value.trim();
+      if (pin !== ADMIN_PIN) {
+        alert('Incorrect PIN.');
+        return;
+      }
+      document.getElementById('adminLogin').style.display = 'none';
+      document.getElementById('adminControls').style.display = 'block';
+      document.getElementById('noticeInput').value = siteConfig.noticeText || '';
+      document.getElementById('noticeToggle').checked = Boolean(siteConfig.showNotice);
+      document.getElementById('scheduleInput').value = siteConfig.scheduleNote || 'Tuesday: Partially Off';
+      renderAdminProducts();
+    }
+
+    function addProduct() {
+      const input = document.getElementById('newProductInput');
+      const val = input.value.trim();
+      if (!val) return;
+      siteConfig.products.push(val);
+      input.value = '';
+      renderAdminProducts();
+    }
+
+    function saveAdminChanges() {
+      siteConfig.noticeText = document.getElementById('noticeInput').value;
+      siteConfig.showNotice = document.getElementById('noticeToggle').checked;
+      siteConfig.scheduleNote = document.getElementById('scheduleInput').value.trim() || 'Tuesday: Partially Off';
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(siteConfig));
+      renderSite();
+      closeAdmin();
+    }
+
+    function copyDefaultsSnippet() {
+      const updated = {
+        products: siteConfig.products,
+        noticeText: document.getElementById('noticeInput').value,
+        showNotice: document.getElementById('noticeToggle').checked,
+        scheduleNote: document.getElementById('scheduleInput').value.trim() || 'Tuesday: Partially Off'
+      };
+      const snippet = `const DEFAULT_CONFIG = ${JSON.stringify(updated, null, 2)};`;
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(snippet).then(() => alert('DEFAULT_CONFIG copied! Paste it into index.html on GitHub.'));
+      } else {
+        prompt('Copy this snippet into index.html:', snippet);
+      }
+    }
+
+    function resetToDefaults() {
+      localStorage.removeItem(STORAGE_KEY);
+      siteConfig = { ...DEFAULT_CONFIG, products: [...DEFAULT_CONFIG.products] };
+      renderSite();
+      renderAdminProducts();
+      document.getElementById('noticeInput').value = siteConfig.noticeText;
+      document.getElementById('noticeToggle').checked = siteConfig.showNotice;
+      document.getElementById('scheduleInput').value = siteConfig.scheduleNote;
+    }
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+    renderSite();
+
+    function trackLead(eventName, placement) {
+      if (typeof gtag === 'function') {
+        gtag('event', eventName, { placement: placement });
+      }
+    }
+
+    function copyAddress() {
+      const address = 'C-151, Saini Mohalla, Laxmi Park, Block B, Vandana Vihar, Nangloi, Delhi, 110041';
+      const btn = document.getElementById('copyBtn');
+
+      const showCopied = () => {
+        const original = btn.textContent;
+        btn.textContent = 'Copied!';
+        trackLead('address_copy', 'location_card');
+        setTimeout(() => { btn.textContent = original; }, 1800);
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(address).then(showCopied).catch(() => {});
+      } else {
+        const temp = document.createElement('textarea');
+        temp.value = address;
+        temp.style.position = 'fixed';
+        temp.style.opacity = '0';
+        document.body.appendChild(temp);
+        temp.select();
+        try {
+          document.execCommand('copy');
+          showCopied();
+        } catch (e) {}
+        document.body.removeChild(temp);
+      }
+    }
+  </script>
 </body>
 </html>
